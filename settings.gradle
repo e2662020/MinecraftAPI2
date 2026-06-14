@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url = 'https://maven.aliyun.com/repository/public' }
+    }
+}
+
+rootProject.name = "MinecraftAPI2"
+
+include 'common'
+include 'v1_21_4'

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraftapi",
+  "version": "${version}",
+  "name": "MinecraftAPI",
+  "description": "将游戏内数据通过 WebSocket、API、文件传送到外部系统",
+  "authors": ["RATE"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/minecraftapi/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.minecraftapi.MinecraftAPIClient"],
+    "modmenu": ["dev.minecraftapi.ModMenuIntegration"]
+  },
+  "mixins": ["minecraftapi.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
